@@ -1,10 +1,10 @@
-Country of Origin:
+Country of Origin:USSR
 
-Production Date:
+Production Date:1947-present
 
-Designers:
+Designers:Mikhail Kalashnikov
 
-Manufacturers:
+Manufacturers: Izhevsk , Maahdi, FK, Norinco, ROMARM, Molot, Tula, Arsenal, VEB Gerate and Werkzeugbau Wiesa
 
 
-" "
+"it's so easy a child could use it, and they do "
