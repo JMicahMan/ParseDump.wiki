@@ -1,0 +1,1 @@
+Pistols that cycle by mechanically rotating a cylinder.
