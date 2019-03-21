@@ -1,0 +1,1 @@
+Rifles select fire, Semi-Automatic, or bolt action that fire a full-sized rifle round with a case length longer than 47 millimeters. Intended for use in mid range combat, all though can be adapted for marksman roles
