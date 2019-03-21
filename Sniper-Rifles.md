@@ -1,0 +1,1 @@
+Rifles intended for long range and/or precision use.
