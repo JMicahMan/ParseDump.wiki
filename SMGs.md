@@ -1,0 +1,1 @@
+Machine guns or carbines that fire pistol caliber ammunition
