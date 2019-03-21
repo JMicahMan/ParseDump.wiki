@@ -1,0 +1,1 @@
+Pistols that cycle using the energy from a fired round in some way
