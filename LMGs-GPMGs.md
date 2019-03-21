@@ -1,0 +1,1 @@
+Machine guns that fire either intermediate or full sized rifle ammunition, intended for use primarily in full-auto although can be select fire depending on the model.
