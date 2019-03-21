@@ -1,0 +1,1 @@
+Select-fire rifles that fire an intermediate cartridge with a case length of 47 millimeters or less
